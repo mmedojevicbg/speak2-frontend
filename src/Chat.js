@@ -24,6 +24,7 @@ function Chat() {
       websocket.onopen = () => {
         console.log("WebSocket connected");
         websocket.send("init|");
+        websocket.send("get|");
         setWs(websocket);
       };
 
